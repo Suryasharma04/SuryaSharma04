@@ -1,7 +1,15 @@
 # 🌼 Surya Sharma
 **`Lifetime Learner/Software Engineer`** 
 
-Hi! I am Surya, and I am a curious individual to explore the vast realms of Computer Science. I specialize in turning ideas into reality, having completed projects that showcase my proficiency in various programming languages. From dynamic web applications to mobile solutions, I thrive on bringing innovation to the forefront. With a keen interest in AR/VR, I've delved into immersive technologies, bringing innovation to the forefront. Eager to expand my horizons, I aspire to dive deeper into emerging media, robotics, and artificial intelligence, contributing to the evolution of these dynamic fields.
+Hi! I am Surya :)
+
+On August 18, 2021, I landed in the U.S. as a first-gen college student. Exactly four years later, I started my first job as a software engineer. I didn't plan it that way, but I love that it happened.
+ 
+I'm a software engineer who likes full-stack web development, app development, and XR research. Most recently, I worked at Transonic Systems Inc., building UI components and systems in C++ and QML across several production applications.
+
+I love experimenting and making things just to see if I can. I once gave myself 10 hours to build a wellness app in Swift, and Dot came out of it, complete with a kind little AI assistant named Dotty. I've also built an AR app for art history students, worked on a React web app that helps students study, and helped build a VR research game at Cornell. At the moment, I am building a video game!
+ 
+I'm looking for my next software engineering role, especially in web, mobile, or immersive technology. If you're hiring or just want to talk tech, say hi 💌 and reach out to me at suryaxsharma@gmail.com  
 
 <hr>
 
