@@ -1,5 +1,5 @@
 # 🌼 Surya Sharma
-**`Lifetime Learner/Software Engineer`** 
+**`Software Engineer`** 
 
 Hi! I am Surya :)
 
